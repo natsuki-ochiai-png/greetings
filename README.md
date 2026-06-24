@@ -15,7 +15,7 @@ git clone https://github.com/natsuki-ochiai-png/greetings.git
 cd greetings
 ```
 
-No external dependencies are requiered.
+No external dependencies are required.
 
 ## Usage
 
